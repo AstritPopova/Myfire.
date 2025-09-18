@@ -1,0 +1,7 @@
+{
+  "name": "Myfire",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
